@@ -37,4 +37,20 @@ public class actor {
     public String getFirstName() {
         return FirstName;
     }
+
+    public Regions getActorRegion() {
+        return actorRegion;
+    }
+
+    public void setActorRegion(Regions actorRegion) {
+        this.actorRegion = actorRegion;
+    }
+
+    public String getEmail() {
+        return email;
+    }
+
+    public void setEmail(String email) {
+        this.email = email;
+    }
 }
