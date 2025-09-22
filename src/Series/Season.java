@@ -5,24 +5,35 @@ import java.util.Map;
 
 public class Season {
 
-    private int seasonNumber;
+    private String id;
     private int seasonReleaseDate;
     private ArrayList<Episode> episodes = new ArrayList<>();
 
-    public Season(int seasonNumber, int seasonReleaseDate, ArrayList<Episode> episodes) {
-        this.seasonNumber = seasonNumber;
+    public Season(String id, int seasonReleaseDate, ArrayList<Episode> episodes) {
+        this.id = id;
         this.seasonReleaseDate = seasonReleaseDate;
         this.episodes = episodes;
 
 
     }
-
-    public int getSeasonNumber() {
-        return seasonNumber;
+    public Season(String id, int seasonReleaseDate) {
+        this.id = id;
+        this.seasonReleaseDate = seasonReleaseDate;
     }
 
-    public void setSeasonNumber(int seasonNumber) {
-        this.seasonNumber = seasonNumber;
+
+    public void addEpisdoe(Episode episode){
+        episodes.add(episode);
+    }
+
+
+
+    public String getId() {
+        return id;
+    }
+
+    public void setId(String id) {
+        this.id = id;
     }
 
     public int getSeasonReleaseDate() {

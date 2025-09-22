@@ -2,28 +2,31 @@ package Series;
 
 public class Episode {
 
-    private int episodeLength;
+    private String id;
+    private int length;
     private String episodeDirector;
-    private float IMDBRating;
-    private String protagonists;
+    private float imdBRating;
+    private String mainCharacter;
 
 
-    public Episode(int episodeLength, String episodeDirector, float IMDBRating, String protagonists) {
+    public Episode(String id, int length, String episodeDirector, float imdBRating, String mainCharacter) {
 
-        this.episodeLength = episodeLength;
+        this.id = id;
+        this.length = length;
         this.episodeDirector = episodeDirector;
-        this.IMDBRating = IMDBRating;
-        this.protagonists = protagonists;
+        this.imdBRating = imdBRating;
+        this.mainCharacter = mainCharacter;
 
     }
 
 
-    public int getEpisodeLength() {
-        return episodeLength;
+
+    public int getLength() {
+        return length;
     }
 
-    public void setEpisodeLength(int episodeLength) {
-        this.episodeLength = episodeLength;
+    public void setLength(int length) {
+        this.length = length;
     }
 
     public String getEpisodeDirector() {
@@ -34,19 +37,27 @@ public class Episode {
         this.episodeDirector = episodeDirector;
     }
 
-    public float getIMDBRating() {
-        return IMDBRating;
+    public float getImdBRating() {
+        return imdBRating;
     }
 
-    public void setIMDBRating(int IMDBRating) {
-        this.IMDBRating = IMDBRating;
+    public void setImdBRating(int imdBRating) {
+        this.imdBRating = imdBRating;
     }
 
-    public String getProtagonists() {
-        return protagonists;
+    public String getMainCharacter() {
+        return mainCharacter;
     }
 
-    public void setProtagonists(String protagonists) {
-        this.protagonists = protagonists;
+    public void setMainCharacter(String mainCharacter) {
+        this.mainCharacter = mainCharacter;
+    }
+
+    public String getId() {
+        return id;
+    }
+
+    public void setId(String id) {
+        this.id = id;
     }
 }

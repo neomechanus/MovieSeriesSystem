@@ -5,18 +5,39 @@ import java.util.HashMap;
 import java.util.Map;
 
 public class Series {
-
+    private String id;
     private String title;
     private String seriesGenre;
     private Map<Integer, Integer> seriesUserRating = new HashMap<>();
     private ArrayList<Season> seasons = new ArrayList<>();
 
-    public Series(String title,String seriesGenre, Map<Integer, Integer> seriesUserRating, ArrayList<Season> seasons ) {
+    public Series(String id,String title,String seriesGenre, Map<Integer, Integer> seriesUserRating, ArrayList<Season> seasons ) {
+        this.id = id;
         this.title = title;
         this.seriesGenre = seriesGenre;
         this.seriesUserRating = seriesUserRating;
         this.seasons = seasons;
     }
+
+
+    public float averageUserReviewSeriesCalculation() {
+        float userCounter = 0;
+        float userRatingAccumulator = 0;
+        for (Map.Entry<Integer,Integer> mapElement : seriesUserRating.entrySet()){
+            userRatingAccumulator += (float)mapElement.getValue();
+            userCounter++;
+        }
+        return userRatingAccumulator/userCounter;
+    }
+
+    public void userRatingAddition(int userID, int movieRating){
+        seriesUserRating.put(userID, movieRating);
+    }
+
+    public void userSeasonAddition(Season season){
+        seasons.add(season);
+    }
+
 
     public String getTitle() {
         return title;
@@ -57,5 +78,13 @@ public class Series {
 
     public void setSeasons(ArrayList<Season> seasons) {
         this.seasons = seasons;
+    }
+
+    public String getId() {
+        return id;
+    }
+
+    public void setId(String id) {
+        this.id = id;
     }
 }

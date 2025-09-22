@@ -1,6 +1,6 @@
-import java.util.regex.Matcher;
+package Exceptions;
+
 import java.util.regex.Pattern;
-import java.util.ArrayList;
 
 // Class to validate the email that is gonna give true of false
 
